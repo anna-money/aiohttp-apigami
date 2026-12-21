@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Repository links in README and package metadata point to `anna-money`; removed the pre-commit.ci badge and config ([#154](https://github.com/anna-money/aiohttp-apigami/pull/154)).
+
 ## [0.10.1] - 2026-10-27
 
 ### Added
