@@ -1,12 +1,11 @@
 # aiohttp-apigami
 
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/kulapard/aiohttp-apigami/ci.yml?branch=master)
-[![codecov](https://codecov.io/github/kulapard/aiohttp-apigami/graph/badge.svg?token=Y5EJBF1F25)](https://codecov.io/github/kulapard/aiohttp-apigami)
-[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/kulapard/aiohttp-apigami/master.svg)](https://results.pre-commit.ci/latest/github/kulapard/aiohttp-apigami/master)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/anna-money/aiohttp-apigami/ci.yml?branch=master)
+[![codecov](https://codecov.io/github/anna-money/aiohttp-apigami/graph/badge.svg?token=Y5EJBF1F25)](https://codecov.io/github/anna-money/aiohttp-apigami)
 [![PyPI - Version](https://img.shields.io/pypi/v/aiohttp-apigami?color=%2334D058&label=pypi%20package)](https://pypi.org/project/aiohttp-apigami)
 [![PyPI Downloads](https://static.pepy.tech/badge/aiohttp-apigami)](https://pepy.tech/projects/aiohttp-apigami)
 ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/aiohttp-apigami)
-[![GitHub license](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/kulapard/aiohttp-apigami/blob/master/LICENSE)
+[![GitHub license](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/anna-money/aiohttp-apigami/blob/master/LICENSE)
 
 ---
 
@@ -647,11 +646,11 @@ This library follows semantic versioning:
 - **Minor version**: New backward-compatible features
 - **Patch version**: Backward-compatible bug fixes
 
-See [GitHub releases](https://github.com/kulapard/aiohttp-apigami/releases) for version history.
+See [GitHub releases](https://github.com/anna-money/aiohttp-apigami/releases) for version history.
 
 ## 💬 Support
 
-If you encounter issues or have suggestions, please [open an issue](https://github.com/kulapard/aiohttp-apigami/issues).
+If you encounter issues or have suggestions, please [open an issue](https://github.com/anna-money/aiohttp-apigami/issues).
 
 Please ⭐ this repository if it helped you!
 
