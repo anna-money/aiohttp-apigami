@@ -51,8 +51,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/kulapard/aiohttp-apigami"
-Issues = "https://github.com/kulapard/aiohttp-apigami/issues"
+Homepage = "https://github.com/anna-money/aiohttp-apigami"
+Issues = "https://github.com/anna-money/aiohttp-apigami/issues"
 
 [tool.mypy]
 strict = true
